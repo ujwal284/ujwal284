@@ -1,10 +1,8 @@
 # Hi there 👋, I'm Ujwal Raj Khanal
 
-## Full Stack Software Developer | IT Head | Project Manager
+## Full Stack Software Developer 
 
 I am a Full Stack Software Developer from Nepal passionate about building scalable web applications, modern software products, and solving real-world business problems.
-
-Currently I work as the **IT Head at StockArts Securities**, where I manage IT infrastructure, networking, servers, and technical operations.
 
 I am also the **Co-Founder & Project Manager of GharFix**, leading product development while contributing as a Full Stack Developer.
 
